@@ -1,0 +1,35 @@
+{
+  "name": "@redakas/prettier-config",
+  "version": "1.0.0",
+  "description": "Shared Prettier configuration: 100 columns, single quotes, trailing commas, LF, Angular's parser for HTML.",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/andregabrielmelo/redakas-prettier-config.git"
+  },
+  "keywords": [
+    "prettier",
+    "prettier-config",
+    "angular"
+  ],
+  "exports": "./index.json",
+  "files": [
+    "index.json"
+  ],
+  "peerDependencies": {
+    "prettier": ">=3"
+  },
+  "publishConfig": {
+    "access": "public",
+    "provenance": true
+  },
+  "scripts": {
+    "format": "prettier --write .",
+    "format:check": "prettier --check .",
+    "test": "node test/check.mjs"
+  },
+  "prettier": "./index.json",
+  "devDependencies": {
+    "prettier": "^3.10.1"
+  }
+}

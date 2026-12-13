@@ -1,0 +1,4 @@
+package-lock.json
+CHANGELOG.md
+# Unformatted on purpose: test/check.mjs expects Prettier to flag it.
+test/unformatted.ts
